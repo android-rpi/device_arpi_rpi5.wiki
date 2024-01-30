@@ -8,4 +8,4 @@ Install it with 'adb install Cobalt_arm64.apk'
 ### Source
 https://www.cobalt.dev/development/setup-android.html
 
-clang should have been installed on host machine
+To build it, clang should have been installed on host machine
